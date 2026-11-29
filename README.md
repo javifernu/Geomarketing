@@ -1,4 +1,4 @@
-# Sitio web · Geomarketing para pymes
+# GeoPym · Sitio web
 
 Página de una sola sección (one-page) hecha con Next.js y Tailwind CSS. No usa base de datos ni login.
 
@@ -8,7 +8,6 @@ Página de una sola sección (one-page) hecha con Next.js y Tailwind CSS. No usa
 
 Lo que falta completar está marcado con `[PENDIENTE...]` y se ve en el sitio con un resaltado amarillo:
 
-- Nombre de la consultora (`nombre`)
 - Enlace de agenda (`agendaUrl`). Mientras falte, los botones llevan a la sección de contacto.
 - WhatsApp, correo, LinkedIn y zona de cobertura (`contacto`)
 - Foto: copia la imagen en `public/` (por ejemplo `public/javiera.jpg`) y escribe `foto: "/javiera.jpg"` en `sobreMi`.

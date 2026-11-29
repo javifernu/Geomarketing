@@ -11,13 +11,13 @@
 
 export const sitio = {
   // ─── Marca ────────────────────────────────────────────────────────────
-  nombre: "[PENDIENTE: nombre de la consultora]",
+  nombre: "GeoPym",
   // Texto corto que acompaña al nombre en el encabezado y el pie de página.
   bajada: "Geomarketing para pymes",
 
   // Título y descripción que aparecen en Google y al compartir el enlace.
   seo: {
-    titulo: "Elige dónde abrir tu próximo local | Geomarketing para pymes en Chile",
+    titulo: "GeoPym | Elige dónde abrir tu próximo local",
     descripcion:
       "Análisis de ubicación y mapas para salones de manicure y pymes de servicios en Chile que quieren abrir o expandir su local. Agenda un diagnóstico gratuito.",
   },
