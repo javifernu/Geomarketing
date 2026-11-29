@@ -1,26 +1,56 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  /* Azul petróleo: color principal */
+  --color-petroleo-950: #082630;
+  --color-petroleo-900: #0d3742;
+  --color-petroleo-800: #134a57;
+  --color-petroleo-700: #1b5f6e;
+  --color-petroleo-600: #267585;
+  --color-petroleo-500: #3f8e9c;
+  --color-petroleo-300: #8fc0c8;
+  --color-petroleo-200: #bcd9de;
+  --color-petroleo-100: #dcecee;
+  --color-petroleo-50: #eef6f7;
+
+  /* Coral: color de acento (botones y puntos clave) */
+  --color-coral-700: #a63c26;
+  --color-coral-600: #c2492f;
+  --color-coral-500: #e0644a;
+  --color-coral-400: #ee8468;
+  --color-coral-200: #f8c8b9;
+  --color-coral-100: #fce6de;
+
+  /* Neutros */
+  --color-arena-50: #faf8f5;
+  --color-arena-100: #f3efe9;
+  --color-arena-200: #e7e1d8;
+  --color-tinta: #17262b;
+  --color-suave: #51646a;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-tinta);
+}
+
+/* Evita que el encabezado fijo tape el título al saltar a una sección */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background: var(--color-coral-200);
 }

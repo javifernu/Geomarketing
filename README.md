@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sitio web · Geomarketing para pymes
 
-## Getting Started
+Página de una sola sección (one-page) hecha con Next.js y Tailwind CSS. No usa base de datos ni login.
 
-First, run the development server:
+## Cómo editar los textos
+
+**Todo el texto del sitio está en `src/content/sitio.ts`.** Cambia ahí nombres, enlaces y datos de contacto. No necesitas tocar los componentes.
+
+Lo que falta completar está marcado con `[PENDIENTE...]` y se ve en el sitio con un resaltado amarillo:
+
+- Nombre de la consultora (`nombre`)
+- Enlace de agenda (`agendaUrl`). Mientras falte, los botones llevan a la sección de contacto.
+- WhatsApp, correo, LinkedIn y zona de cobertura (`contacto`)
+- Foto: copia la imagen en `public/` (por ejemplo `public/javiera.jpg`) y escribe `foto: "/javiera.jpg"` en `sobreMi`.
+
+## Mapas
+
+Los mapas son ilustraciones SVG de ejemplo y no muestran datos reales. Están en `src/components/mapas/`.
+Cuando tengas tus mapas de QGIS o ArcGIS, expórtalos como PNG o JPG en `public/` y reemplaza los componentes correspondientes.
+
+## Trabajar en tu computador
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Publicar en Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Sube este repositorio a GitHub.
+2. En vercel.com, elige "Add New → Project" e importa el repositorio. No hay que cambiar ninguna configuración.
+3. Opcional: cuando tengas dominio, agrega la variable de entorno `NEXT_PUBLIC_SITE_URL` (por ejemplo `https://www.tudominio.cl`).
