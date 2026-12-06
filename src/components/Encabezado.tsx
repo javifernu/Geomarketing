@@ -34,7 +34,7 @@ export function Encabezado() {
       >
         Saltar al contenido
       </a>
-      <Contenedor className="flex h-16 items-center justify-between gap-4 lg:h-18">
+      <Contenedor className="flex h-16 items-center justify-between gap-4 xl:h-18">
         <a href="#inicio" className="flex min-w-0 items-center gap-3" onClick={() => setAbierto(false)}>
           <Logo className="size-9 shrink-0" />
           <span className="min-w-0 max-w-[15rem] leading-tight">
@@ -45,7 +45,7 @@ export function Encabezado() {
           </span>
         </a>
 
-        <nav aria-label="Principal" className="hidden items-center gap-6 lg:flex xl:gap-7">
+        <nav aria-label="Principal" className="hidden items-center gap-6 xl:flex">
           {sitio.menu.map((item) => (
             <a
               key={item.href}
@@ -60,7 +60,7 @@ export function Encabezado() {
 
         <button
           type="button"
-          className="inline-flex size-11 items-center justify-center rounded-full text-petroleo-900 hover:bg-petroleo-50 lg:hidden"
+          className="inline-flex size-11 items-center justify-center rounded-full text-petroleo-900 hover:bg-petroleo-50 xl:hidden"
           aria-expanded={abierto}
           aria-controls="menu-movil"
           onClick={() => setAbierto((v) => !v)}
@@ -77,7 +77,7 @@ export function Encabezado() {
       </Contenedor>
 
       {abierto && (
-        <nav id="menu-movil" aria-label="Principal" className="border-t border-arena-200 bg-white lg:hidden">
+        <nav id="menu-movil" aria-label="Principal" className="border-t border-arena-200 bg-white xl:hidden">
           <Contenedor className="flex flex-col py-3">
             {sitio.menu.map((item) => (
               <a

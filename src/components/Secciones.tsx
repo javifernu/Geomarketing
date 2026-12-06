@@ -201,6 +201,44 @@ export function SobreMi() {
   );
 }
 
+/* ───────────────────────────── Presentación ───────────────────────────── */
+
+export function Presentacion() {
+  const t = sitio.presentacion;
+  return (
+    <section id="presentacion" className="bg-arena-50 pt-20 sm:pt-24 lg:pt-28">
+      <Contenedor>
+        <div className="max-w-2xl">
+          <Antetitulo>{t.antetitulo}</Antetitulo>
+          <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-petroleo-950 sm:text-4xl">{t.titulo}</h2>
+          <p className="mt-5 text-lg leading-relaxed text-suave">{t.texto}</p>
+        </div>
+        {/* 16:9 desde tablet; en celular un formato más alto para que el texto se lea */}
+        <div className="mt-10 aspect-[3/4] w-full overflow-hidden rounded-3xl bg-petroleo-900 shadow-xl ring-1 ring-black/5 sm:aspect-video">
+          <iframe
+            src={t.archivo}
+            title="Presentación de GeoPym"
+            loading="lazy"
+            className="h-full w-full border-0"
+          />
+        </div>
+        <a
+          href={t.archivo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-full font-semibold text-petroleo-800 underline-offset-4 transition hover:text-coral-600 hover:underline"
+        >
+          {t.enlace}
+          <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+            <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+          </svg>
+          <span className="sr-only"> (se abre en una pestaña nueva)</span>
+        </a>
+      </Contenedor>
+    </section>
+  );
+}
+
 /* ───────────────────────────── Contacto ───────────────────────────── */
 
 function Canal({

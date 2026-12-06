@@ -223,6 +223,41 @@
 
   .progreso { position: fixed; top: 0; left: 0; height: 4px; background: var(--coral-500); z-index: 10; transition: width .45s ease; }
 
+  /* Pantallas bajas: celular dentro del sitio (iframe) o celular horizontal */
+  @media (max-height: 640px) and (max-width: 899px) {
+    :root {
+      --t-titulo: clamp(1.5rem, 6.5vw, 2.1rem);
+      --t-grande: 1.1rem;
+      --t-texto: 1rem;
+      --t-chico: .85rem;
+    }
+    .slide { padding: 1.1rem 1.2rem 4.4rem; }
+    .marca { display: none; }
+    .antetitulo { margin-bottom: .7rem; }
+    .bajada { margin-top: .8rem; }
+    .mapa { max-height: 24vh; }
+    .dos-columnas { gap: 1rem; }
+    .chips { margin-top: 1rem; gap: .45rem; }
+    .chips li { padding: .4em .9em; border-width: 1.5px; }
+    .tarjetas { margin-top: 1rem; gap: .7rem; }
+    .tarjeta { padding: 1rem 1.1rem; border-radius: 1.1rem; }
+    .tarjeta p { margin-top: .35rem; }
+    .pasos { margin-top: 1.1rem; gap: .8rem; }
+    .pasos li { gap: .8rem; }
+    .pasos li::before { width: 2.4rem; height: 2.4rem; font-size: 1.05rem; box-shadow: 0 0 0 .3rem var(--petroleo-900); }
+    .pasos p { margin-top: .15rem; font-size: .8rem; }
+    .cifra { font-size: 4.6rem; }
+    .dato { gap: .8rem; }
+    .remate { margin-top: 1rem; padding: .9rem 1rem; }
+    .checklist { margin-top: 1rem; gap: .45rem; }
+    .checklist li { padding: .55rem .85rem; font-size: .95rem; }
+    .cta { margin-top: 1rem; gap: .6rem; }
+    .boton { font-size: 1rem; }
+    .barra { padding: .6rem .9rem; }
+    .flechas button { width: 2.6rem; height: 2.6rem; }
+    .contador { font-size: .85rem; padding: .35rem .75rem; }
+  }
+
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 </head>

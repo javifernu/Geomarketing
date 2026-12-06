@@ -1,5 +1,5 @@
 import { Encabezado } from "@/components/Encabezado";
-import { ComoTrabajo, Contacto, Inicio, Pie, Problema, Servicios, SobreMi } from "@/components/Secciones";
+import { ComoTrabajo, Contacto, Inicio, Pie, Presentacion, Problema, Servicios, SobreMi } from "@/components/Secciones";
 
 export default function Pagina() {
   return (
@@ -11,6 +11,7 @@ export default function Pagina() {
         <Servicios />
         <ComoTrabajo />
         <SobreMi />
+        <Presentacion />
         <Contacto />
       </main>
       <Pie />

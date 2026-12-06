@@ -49,6 +49,7 @@ export const sitio = {
     { texto: "Servicios", href: "#servicios" },
     { texto: "Cómo trabajo", href: "#como-trabajo" },
     { texto: "Sobre mí", href: "#sobre-mi" },
+    { texto: "Presentación", href: "#presentacion" },
     { texto: "Contacto", href: "#contacto" },
   ],
 
@@ -199,6 +200,16 @@ export const sitio = {
       },
       { etiqueta: "Herramientas", valor: "QGIS y ArcGIS" },
     ],
+  },
+
+  // ─── Presentación ─────────────────────────────────────────────────────
+  // Muestra public/slides.html dentro de la página.
+  presentacion: {
+    antetitulo: "Presentación",
+    titulo: "GeoPym en seis diapositivas",
+    texto: "Un resumen rápido de qué problema resuelvo, para quién es y cómo trabajo. Avanza con las flechas o deslizando con el dedo.",
+    archivo: "/slides.html",
+    enlace: "Ver en pantalla completa",
   },
 
   // ─── Contacto ─────────────────────────────────────────────────────────
