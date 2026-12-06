@@ -8,7 +8,7 @@ const descripciones: Record<TipoMapa, string> = {
   comparar: "Mapa de ejemplo que compara tres zonas candidatas y destaca la más conveniente.",
   competencia: "Mapa de ejemplo con un local, su zona de influencia y la competencia cercana.",
   personas: "Mapa de ejemplo que muestra, con colores más intensos, dónde se concentran más personas del público buscado.",
-  actual: "Mapa de ejemplo con un local actual y el área desde donde llegan sus clientas.",
+  actual: "Mapa de ejemplo con un local actual y el área desde donde llegan sus clientes.",
 };
 
 function Rombo({ x, y }: { x: number; y: number }) {

@@ -9,7 +9,7 @@ const zonas = [
   { id: "C", x: 548, y: 128, r: 58 },
 ];
 
-const clientas = [
+const clientes = [
   ...nube(11, 80, 392, 222, 92, 82),
   ...nube(23, 26, 160, 300, 70),
   ...nube(37, 16, 548, 130, 60),
@@ -38,7 +38,7 @@ export function MapaPrincipal({ className = "" }: { className?: string }) {
       <title id="mapa-principal-titulo">Mapa ilustrativo de ejemplo</title>
       <desc id="mapa-principal-desc">
         Un mapa de ejemplo que compara tres zonas candidatas para abrir un local. La zona B
-        concentra más clientas potenciales y menos competencia, por eso aparece como recomendada.
+        concentra más clientes potenciales y menos competencia, por eso aparece como recomendada.
       </desc>
       <defs>
         <clipPath id="mp-marco">
@@ -83,8 +83,8 @@ export function MapaPrincipal({ className = "" }: { className?: string }) {
         {/* Brillo de la zona recomendada */}
         <circle cx={392} cy={222} r={150} fill="url(#mp-brillo)" />
 
-        {/* Clientas potenciales */}
-        {clientas.map((p, i) => (
+        {/* Clientes potenciales */}
+        {clientes.map((p, i) => (
           <circle key={i} cx={p.x} cy={p.y} r="3.2" fill={colores.coral} opacity="0.55" />
         ))}
 
@@ -140,7 +140,7 @@ export function MapaPrincipal({ className = "" }: { className?: string }) {
           </text>
           <g fontSize="12.5" fill="#17262b">
             <circle cx="24" cy="48" r="4.5" fill={colores.coral} opacity="0.7" />
-            <text x="40" y="52.5">Clientas potenciales</text>
+            <text x="40" y="52.5">Clientes potenciales</text>
             <rect x="19" y="65" width="10" height="10" transform="rotate(45 24 70)" fill={colores.competencia} />
             <text x="40" y="74.5">Competencia</text>
             <circle cx="24" cy="92" r="7" fill="none" stroke={colores.petroleo} strokeWidth="1.8" strokeDasharray="3 3" />

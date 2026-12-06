@@ -19,7 +19,7 @@ export const sitio = {
   seo: {
     titulo: "GeoPym | Elige dónde abrir tu próximo local",
     descripcion:
-      "Análisis de ubicación y mapas para salones de manicure y pymes de servicios en Chile que quieren abrir o expandir su local. Agenda un diagnóstico gratuito.",
+      "Análisis de ubicación y mapas para negocios de servicios en Chile que están evaluando dónde abrir su próxima sucursal. Agenda un diagnóstico gratuito.",
   },
 
   // ─── Enlaces y contacto ───────────────────────────────────────────────
@@ -56,10 +56,10 @@ export const sitio = {
 
   // ─── Inicio ───────────────────────────────────────────────────────────
   inicio: {
-    antetitulo: "Análisis de ubicación para pymes en Chile",
-    titulo: "Elige dónde abrir tu próximo local con información, no a ciegas.",
+    antetitulo: "Análisis de ubicación para negocios de servicios en Chile",
+    titulo: "Elige dónde abrir tu próxima sucursal con información, no a ciegas.",
     texto:
-      "Ayudo a salones de manicure y otras pymes de servicios a decidir dónde abrir o expandirse. Con mapas claros vas a ver dónde están tus clientas, dónde está tu competencia y qué zona tiene más oportunidades.",
+      "Ayudo a negocios de servicios con uno a tres locales, como salones de belleza, gimnasios, cafeterías, centros de estética o clínicas, a decidir dónde abrir su próxima sucursal. Con mapas claros vas a ver dónde están tus clientes, dónde está tu competencia y qué zona tiene más oportunidades.",
     botonSecundario: "Ver cómo trabajo",
     nota: "30 minutos por videollamada · Sin costo ni compromiso",
   },
@@ -67,19 +67,19 @@ export const sitio = {
   // ─── El problema ──────────────────────────────────────────────────────
   problema: {
     antetitulo: "El problema",
-    titulo: "Abrir un local cuesta caro. Equivocarse de ubicación sale todavía más caro.",
+    titulo: "Abrir una nueva sucursal cuesta caro. Equivocarse de ubicación sale todavía más caro.",
     texto:
-      "Muchas pymes eligen dónde instalarse por intuición, por recomendación de un conocido o porque apareció un local disponible. Estas son las dudas que más se repiten:",
+      "Cuando un negocio crece, el lugar de la nueva sucursal muchas veces se elige por intuición, por recomendación de un conocido o porque apareció un local disponible. Estas son las dudas que más se repiten:",
     puntos: [
       {
-        titulo: "¿Habrá clientas cerca?",
+        titulo: "¿Habrá clientes cerca?",
         texto:
-          "Un buen local en la calle equivocada puede tardar meses en llenarse, aunque el servicio sea excelente.",
+          "Un buen local en la calle equivocada puede tardar meses en llenarse, aunque tu servicio sea excelente.",
       },
       {
         titulo: "¿Cuánta competencia voy a tener?",
         texto:
-          "Puede haber tres salones a dos cuadras y enterarte recién cuando ya firmaste el arriendo.",
+          "Puede haber tres negocios como el tuyo a dos cuadras y enterarte recién cuando ya firmaste el arriendo.",
       },
       {
         titulo: "¿Cuál de estas zonas me conviene?",
@@ -87,9 +87,9 @@ export const sitio = {
           "Cuando tienes dos o tres opciones, es difícil compararlas sin ver la información lado a lado.",
       },
       {
-        titulo: "¿Por qué funciona mi local actual?",
+        titulo: "¿Por qué funcionan mis locales actuales?",
         texto:
-          "Si no sabes qué hace que tu local funcione, es difícil repetirlo en una segunda sucursal.",
+          "Si no sabes qué hace que tus locales funcionen, es difícil repetirlo en una nueva sucursal.",
       },
     ],
     cierre:
@@ -105,12 +105,12 @@ export const sitio = {
     lista: [
       {
         mapa: "comparar",
-        titulo: "Dónde abrir tu próximo local",
+        titulo: "Dónde abrir tu próxima sucursal",
         texto:
           "Comparamos las zonas o comunas que estás considerando y te digo cuál tiene más potencial para tu negocio.",
         incluye: [
           "Mapa comparativo de las zonas candidatas",
-          "Ventajas y riesgos de cada opción",
+          "Ventajas y riesgos de cada opción, también frente a tus locales actuales",
           "Una recomendación clara y justificada",
         ],
       },
@@ -118,10 +118,10 @@ export const sitio = {
         mapa: "competencia",
         titulo: "Competencia y zona de influencia",
         texto:
-          "Identifico qué negocios parecidos al tuyo hay cerca y hasta dónde llegan realmente tus clientas.",
+          "Identifico qué negocios parecidos al tuyo hay cerca y hasta dónde llegan realmente tus clientes.",
         incluye: [
           "Mapa de la competencia cercana",
-          "El área desde donde vienen tus clientas",
+          "El área desde donde vienen tus clientes",
           "Sectores con espacio para crecer",
         ],
       },
@@ -129,7 +129,7 @@ export const sitio = {
         mapa: "personas",
         titulo: "Quién vive y transita en la zona",
         texto:
-          "Te muestro quiénes viven, trabajan y circulan por el sector, para saber si se parecen a tu clienta ideal.",
+          "Te muestro quiénes viven, trabajan y circulan por el sector, para saber si se parecen a tu cliente ideal.",
         incluye: [
           "Perfil de las personas del sector",
           "Puntos con mucho movimiento: metro, comercio y oficinas",
@@ -138,13 +138,13 @@ export const sitio = {
       },
       {
         mapa: "actual",
-        titulo: "Revisión de tu ubicación actual",
+        titulo: "Revisión de tus locales actuales",
         texto:
-          "Analizo por qué tu local funciona donde está, para que repitas lo que sirve en tu próxima sucursal.",
+          "Analizo por qué tus locales funcionan donde están, para que repitas lo que sirve en tu próxima sucursal.",
         incluye: [
-          "Fortalezas y debilidades de tu ubicación",
+          "Fortalezas y debilidades de cada ubicación",
           "Qué buscar en una nueva sucursal",
-          "Ideas para atraer más clientas del sector",
+          "Ideas para atraer más clientes del sector",
         ],
       },
     ],
@@ -158,7 +158,7 @@ export const sitio = {
       {
         titulo: "Diagnóstico gratuito",
         texto:
-          "Conversamos 30 minutos por videollamada sobre tu negocio, tus clientas y las zonas que tienes en mente.",
+          "Conversamos 30 minutos por videollamada sobre tu negocio, tus clientes y las zonas que tienes en mente.",
       },
       {
         titulo: "Reúno la información",
@@ -189,7 +189,7 @@ export const sitio = {
       "Hola, soy Javiera. Estudié Geografía en Brigham Young University (BYU) y estoy cursando un MBA en Gestión de Negocios en la Universidad Técnica Federico Santa María.",
       "Me dedico a esto porque junta dos cosas que me apasionan: entender cómo funcionan los lugares y ayudar a que los negocios crezcan.",
       "Trabajo con herramientas profesionales de mapas como QGIS y ArcGIS, pero tú no necesitas saber nada de eso. Mi trabajo es traducir el análisis en respuestas claras para tu negocio.",
-      "Parto trabajando con salones de manicure, un rubro donde la ubicación marca una gran diferencia, y también ayudo a otras pymes de servicios.",
+      "Trabajo con negocios de servicios que tienen entre uno y tres locales, donde elegir bien la ubicación de la próxima sucursal marca una gran diferencia.",
     ],
     datos: [
       { etiqueta: "Formación", valor: "Geografía, Brigham Young University (BYU)" },
@@ -212,7 +212,7 @@ export const sitio = {
   },
 
   pie: {
-    texto: "Análisis de ubicación para salones de manicure y pymes de servicios en Chile.",
+    texto: "Análisis de ubicación para negocios de servicios en Chile.",
     notaMapas:
       "Los mapas de este sitio son ilustraciones de ejemplo y no representan datos reales.",
   },
